@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.categories {
+  padding: 80px 40px;
+  background: #f7f7f7;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h6 {
+  color: #3b82f6;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.section-title h2 {
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+.grid {
+  max-width: 1280px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 250px;
+  gap: 20px;
+}
+
+/* Items */
+.item {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  transition: 0.4s;
+}
+
+.item:hover .overlay {
+  background: rgba(0,0,0,0.2);
+}
+
+/* Content */
+.content {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: #fff;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+.content h4 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.content p {
+  margin: 5px 0 0;
+  color: #3b82f6;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Grid Sizes */
+.big {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer {
+  background: #0f172a;
+  color: #fff;
+  padding: 80px 24px 40px;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 48px;
+}
+
+h4 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.links li {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.links a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.links a:hover {
+  transform: translateX(8px);
+}
+
+.contact p {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.material-symbols-outlined {
+  color: #38bdf8;
+}
+
+.social {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.social a {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+.social a:hover {
+  background: #38bdf8;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.newsletter-text {
+  margin-bottom: 24px;
+  color: #cbd5f5;
+}
+
+.newsletter {
+  position: relative;
+}
+
+.newsletter input {
+  width: 100%;
+  padding: 14px 120px 14px 16px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.newsletter button {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  bottom: 4px;
+  padding: 0 24px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 64px;
+  padding-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.footer-bottom a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.bottom-links a {
+  margin-left: 16px;
+  color: #fff;
+  font-weight: 400;
+}
+
+.bottom-links a:hover {
+  color: #38bdf8;
+}
+
+</style>
+</head>
+<body>
+    <section class="categories">
+  <div class="section-title">
+    <h6>Categories</h6>
+    <h2>Courses Categories</h2>
+  </div>
+
+  <div class="grid">
+    <!-- Big Item -->
+    <div class="item big" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCl7wkU3ovohZ45XZOo-4wXfcKwdVA0MkOq2uwF4K5AHKWilFAZHEWMFuY8OWYjwMz97T4pJQSHDTynRAvht4uHXRUep9hZyXNaepMcBO2aWzGfBp-JNAprreFBfIPwMBxEjXruUQTK1It7_weqty0SOhYGt4cAiQhUufeaVZ23syBBk98D9izxyfvOQ9kH1x-9zz3Uh7cBU_rljaq4MtwT8o5-WU-RxGIJkaqg-CQHzABBUjEx854MP4cVLQdEa3_H-vBcAAi2KUI');">
+      <div class="overlay"></div>
+      <div class="content">
+        <h4>Web Design</h4>
+        <p>49 Courses</p>
+      </div>
+    </div>
+
+    <!-- Small Items -->
+    <div class="item" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_bxCVemPhwOQG2If1uW6G_zG4SqblsGNsVcTunkJurCDEXBSlRlROiN-qFolhCEtXZ7CRUiwVTfxP3dW_xKvJ9GrIRJOEGlWAPTqP3UnN3IrQRn2s85Jm7p4Rd3QTPYeypo1ibXOCSfGSbtv2nKU7uZP_HGhEBLbRvRrlzlDNeaQHy77EPyRhw7BV9qQ6dGdqpat_zwqULKcCA2XVm56AZP5Hw_F8ia37EgtHzLo053dZApGmO1HUFZqOUPVwoIFG1eh-CWs_2us');">
+      <div class="overlay"></div>
+      <div class="content">
+        <h4>Graphic Design</h4>
+        <p>49 Courses</p>
+      </div>
+    </div>
+
+    <div class="item" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAaZCCmjXNlpeZ-Ag-qJQXG9J9UbM24R3sd9rWPzNtNzW5T6BsWJ0ahcGQPVSw463q6eDJW0TY4sPUhYSQlwYbn42GJeaa7Jebe7eMLPZLprMtNZlFHVH2qyqgAw5XtElRz2sIRsLpRxnd0oS-j2kUL6dshXsWYR_c4vyJAqCZ329tyOEqSfkckoi6q2n14w6E6cyZ6E2-9mA2oGlMh467AuTpjQaQ5FtM9BxcBlpoJLTRMd6z2xC6UkirqZC-dR6u0IyR_qqplIKQ');">
+      <div class="overlay"></div>
+      <div class="content">
+        <h4>Video Editing</h4>
+        <p>49 Courses</p>
+      </div>
+    </div>
+
+    <!-- Wide Item -->
+    <div class="item wide" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDw7igMG4MfogOJpv9gARJl9Qn3M_4GT36br1id164gXIxk4sBHv_z9DjtpcAmkQXc-NZQRTQR74Baf-srA7GTiRxlY1v8VRY-U-mWFsnDbrUxm3f45uzwHkLk6EPJsUTC12bUfLxS2xipvCEZ0ClhZKnun0fk0di26aSikLn37aMvxDF15MFEECOBJfMjULbCLyPIJozdAYcgidCBd6sqRnymnXKIHdHvOjJyp2GwOFQ8MPT4WBSo0S5V2BnK3JuNOAwaTwUcbNnk');">
+      <div class="overlay"></div>
+      <div class="content">
+        <h4>Online Marketing</h4>
+        <p>49 Courses</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Quick Links -->
+    <div>
+      <h4>Quick Link</h4>
+      <ul class="links">
+        <li><a href="#"><span class="material-symbols-outlined">chevron_right</span> About Us</a></li>
+        <li><a href="#"><span class="material-symbols-outlined">chevron_right</span> Contact Us</a></li>
+        <li><a href="#"><span class="material-symbols-outlined">chevron_right</span> Privacy Policy</a></li>
+        <li><a href="#"><span class="material-symbols-outlined">chevron_right</span> Terms & Condition</a></li>
+        <li><a href="#"><span class="material-symbols-outlined">chevron_right</span> FAQs & Help</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div>
+      <h4>Contact</h4>
+      <div class="contact">
+        <p><span class="material-symbols-outlined">location_on</span> 123 Street, New York, USA</p>
+        <p><span class="material-symbols-outlined">call</span> +012 345 67890</p>
+        <p><span class="material-symbols-outlined">mail</span> info@example.com</p>
+
+        <div class="social">
+          <a href="#"><span class="material-symbols-outlined">public</span></a>
+          <a href="#"><span class="material-symbols-outlined">share</span></a>
+          <a href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery -->
+    <div>
+      <h4>Gallery</h4>
+      <div class="gallery">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo40dYAiFj9_PN5Sca_
+
+
+  
